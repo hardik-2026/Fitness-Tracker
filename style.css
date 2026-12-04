@@ -1,0 +1,190 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f7f2;
+    color: #222;
+    overflow-x: hidden;
+}
+
+/* NAVIGATION BAR */
+nav {
+    background: #164b38;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav h2 {
+    font-size: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #b9f28b;
+}
+
+/* HOME PAGE */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #c9edce, #a4dcb0);
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* BUTTONS */
+button {
+    background: #164b38;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 8px;
+}
+
+button:hover {
+    background: #287b55;
+}
+
+/* CONTAINER */
+.container {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.container h1,
+.container h2 {
+    margin-bottom: 25px;
+}
+
+/* CARDS */
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 250px;
+    margin: 10px auto;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+.card:hover {
+    box-shadow: 0 10px 25px #164b3840;
+}
+
+.card h2,
+.card h3 {
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.5;
+}
+
+/* LOGIN AND REGISTER FORM */
+.form-box {
+    background: white;
+    width: 350px;
+    max-width: 90%;
+    margin: 60px auto;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 12px #00000020;
+}
+
+.form-box h2 {
+    margin-bottom: 20px;
+}
+
+.form-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+}
+
+.form-box input:focus {
+    border-color: #164b38;
+}
+
+.form-box button {
+    width: 100%;
+}
+
+.form-box p {
+    margin-top: 15px;
+}
+
+.form-box a {
+    color: #164b38;
+}
+
+/* FOOTER */
+footer {
+    background: #164b38;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .hero {
+        padding: 70px 15px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .card {
+        width: 90%;
+    }
+}
